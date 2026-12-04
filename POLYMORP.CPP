@@ -24,6 +24,8 @@ cout<<"\n power:"<<ans;
 void main()
 {
 clrscr();
+cout<<"Deepika.M";
+cout<<"TU6263210311020";
 int a,b;
 cout<<"square program";
 cout<<"enter n:";
