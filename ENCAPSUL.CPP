@@ -22,6 +22,8 @@ cout<<"computational mathematics";
 void main()
 {
 clrscr();
+cout<<"Deepika.m";
+cout<<"TU6263210311020";
 bca jai;
 jai.oop();
 jai.psc();
