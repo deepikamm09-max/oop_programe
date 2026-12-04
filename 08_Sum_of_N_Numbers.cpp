@@ -34,6 +34,8 @@ public:
 void main()
 {
     clrscr();
+    cout<<"Deepika M\n";
+    cout<<"TU6263210311020\n";
     Sum s;
     cout<<"SUM OF N NUMBERS\n";
     s.getdata();
