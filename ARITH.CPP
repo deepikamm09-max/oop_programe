@@ -7,7 +7,7 @@ public:
 void add()
 {
 cout<<"addition";
-cout<<"_____________";
+cout<<"----------";
 cout<<"enter the frist number:";
 cin>>a;
 cout<<"enter the second number:";
@@ -63,6 +63,8 @@ cout<<"modular="<<c;
 void main()
 {
 clrscr();
+cout<<"Deepika M\n";
+cout<<"TU6273210311020\n";
 arithmetic ar;
 ar.add();
 ar.sub();
