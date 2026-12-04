@@ -5,6 +5,8 @@ void main()
 int m1,m2,m3,tot,avg;
 char no[15], name[20];
 clrscr;
+cout<<"Deepika.M";
+coout<<"TU626321031120";
 cout<<"takshashila university";
 cout<<"_______________________";
 cout<<"enter the enrollment no:";
